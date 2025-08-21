@@ -1,0 +1,81 @@
+[
+  {
+    "id": "1",
+    "title": "Wait For You",
+    "author": "James Clear",
+    "rating": 2.5,
+    "price": 18,
+    "coverUrl": "/images/atomic-habits.jpg",
+    "reviews": [
+      {
+        "id": "seed-r1",
+        "user": "Demo",
+        "stars": 3,
+        "comment": "Must-read for habits.",
+        "createdAt": "2024-01-01T00:00:00.000Z",
+        "updatedAt": "2025-08-20T01:19:30.775Z"
+      },
+      {
+        "id": "687548a5-dd95-452e-9864-560514d68522",
+        "user": "Amro Khaled",
+        "stars": 2,
+        "comment": "Hello Kimo",
+        "createdAt": "2025-08-20T18:19:44.636Z"
+      }
+    ],
+    "reviewCount": 2
+  },
+  {
+    "id": "2",
+    "title": "How To Sleep",
+    "author": "Cal Newport",
+    "rating": 3,
+    "price": 24,
+    "coverUrl": "/images/deep-work.jpg",
+    "reviews": [
+      {
+        "id": "81221c63-6128-42f1-946e-77e379d94055",
+        "user": "Amro Kkaled",
+        "stars": 5,
+        "comment": "i love it a lot and it is the best",
+        "createdAt": "2025-08-19T16:14:33.176Z"
+      }
+    ],
+    "reviewCount": 1
+  },
+  {
+    "id": "3",
+    "title": "The last Four Things",
+    "author": "Robert C. Martin",
+    "rating": 2.5,
+    "price": 27,
+    "coverUrl": "/images/clean-code.jpg",
+    "reviews": [
+      {
+        "id": "0621e691-dcee-4692-b2f7-8f6d7f5fb681",
+        "user": "Mohammed",
+        "stars": 2,
+        "comment": "it was more then good",
+        "createdAt": "2025-08-20T01:20:37.873Z"
+      },
+      {
+        "id": "e59f57ad-c5ed-466e-81da-fcaef3f5dbde",
+        "user": "Hasan Khaled",
+        "stars": 3,
+        "comment": "it was somehow good but not that much prefect",
+        "createdAt": "2025-08-20T01:21:13.224Z"
+      }
+    ],
+    "reviewCount": 2
+  },
+  {
+    "id": "4",
+    "title": "The Last Of The First",
+    "author": "Andrew Hunt & David Thomas",
+    "rating": 0,
+    "price": 30,
+    "coverUrl": "/images/pragmatic-programmer.jpg",
+    "reviews": [],
+    "reviewCount": 0
+  }
+]
