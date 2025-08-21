@@ -83,7 +83,7 @@ function Hero({ value, onChange }) {
     <section className="hero" role="banner" aria-label="Discover">
       <div className="hero-bg" />
       <div className="hero-inner">
-        <h1>Books that speak to you<br />Dive in... </h1>
+        <h1>Books that speak to you ...<br />Dive in... </h1>
         <p className="muted">Welcome to your reading escape.</p>
         <div className="search-row">
           <input
